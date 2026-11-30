@@ -174,8 +174,6 @@
     wget
     openssl
     git
-    xfwm4
-    xfwm4-themes
   ];
 
   # this is its own separate thing?

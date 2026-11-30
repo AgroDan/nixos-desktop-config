@@ -1,5 +1,5 @@
 {
-  description = "A very basic flake";
+  description = "Dan's golden-standard flake";
   inputs = {
     clipway = {
       url = "github:krisztianfekete/clipway";
