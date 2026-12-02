@@ -182,6 +182,7 @@
     openssl
     git
     python3
+    file
   ];
 
   # this is its own separate thing?
