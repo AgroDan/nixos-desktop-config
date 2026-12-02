@@ -19,6 +19,8 @@
     sops
     kubectx
     sgt-puzzles
+    jq
+    python314Packages.ipython
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage

@@ -181,6 +181,7 @@
     wget
     openssl
     git
+    python3
   ];
 
   # this is its own separate thing?
