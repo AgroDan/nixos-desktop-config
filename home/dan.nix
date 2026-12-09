@@ -21,6 +21,7 @@
     sgt-puzzles
     jq
     python314Packages.ipython
+    go
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
