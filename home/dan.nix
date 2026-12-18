@@ -22,6 +22,11 @@
     jq
     python314Packages.ipython
     go
+    opencode
+    opencode-desktop
+    binutils
+    dix
+    kubernetes-helm
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage

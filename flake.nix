@@ -14,7 +14,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
-  outputs = { self, nixpkgs, home-manager, sops-nix, ... } @ inputs: {
+  outputs = { self, nixpkgs, home-manager, sops-nix, clipway, ... } @ inputs: {
     nixosConfigurations.nixos-btw = nixpkgs.lib.nixosSystem {
       specialArgs = { inherit inputs; };
       modules = [
@@ -31,6 +31,11 @@
 
             users.dan = import ./home/dan.nix;
           };
+        }
+        clipway.nixosModules.default
+        {
+          virtualisation.vmware.guest.enable = true;
+          services.clipway.enable = true;
         }
       ];
     };

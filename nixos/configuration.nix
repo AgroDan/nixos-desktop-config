@@ -9,7 +9,7 @@
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
       ./vmware-fix.nix
-      inputs.clipway.nixosModules.default
+#      inputs.clipway.nixosModules.default
     ];
 
   # For claude/vscode, etc
@@ -62,11 +62,12 @@
   };
 
   # thanks broadcom
-  services.clipway = {
-    enable = true;
-    # Defaults to graphical-session.target; override if needed:
-    # target = "hyprland-session.target";
-  };
+  # moved this to flakes
+#  services.clipway = {
+#    enable = true;
+#    # Defaults to graphical-session.target; override if needed:
+#    # target = "hyprland-session.target";
+#  };
 
 #  # GNOME
 #  services.displayManager.gdm.enable = true;
