@@ -140,5 +140,12 @@
       path = "${config.home.homeDirectory}/.talos/config";
       mode = "0600";
     };
+
+    secrets."k8s-mcp-talos.token" = {
+      sopsFile = ../secrets/k8s-mcp-talos.token;
+      format = "binary";
+      path = "${config.home.homeDirectory}/.config/k8s-mcp-talos.token";
+      mode = "0600";
+    };
   };
 }
